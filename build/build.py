@@ -60,30 +60,39 @@ BRAND = {
 }
 
 # Automated tests in each project.
-TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Link X-ray", 10), ("Git Durbar", 8),
-         ("Hash Mandala", 7), ("Akash", 6), ("Cipher Himal", 6), ("Dhwani", 5)]
+TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Pahara", 14), ("Link X-ray", 10), ("Mail Trail", 10),
+         ("Sajha Chabi", 9), ("Git Durbar", 8), ("Kavach", 8), ("Hash Mandala", 7), ("Akash", 6),
+         ("Cipher Himal", 6), ("Dhwani", 5)]
 
 # Bytes of hand-written code in the projects above, without libraries.
-CODE = [("JavaScript", 124700), ("PHP", 66399), ("Python", 44325), ("CSS", 23947), ("HTML", 14847)]
+CODE = [("JavaScript", 153482), ("PHP", 88746), ("Python", 65776), ("CSS", 31244), ("HTML", 19573)]
 CODE_FILL = [6, 4, 2, "ink", "soft"]
 
 PROJECTS = [
     ("git-durbar", "Git Durbar", "JavaScript, three.js, GitHub API",
      "Any GitHub profile as a 3D Nepali temple square below the real Himalaya."),
+    ("kavach", "Kavach", "PHP 8.1, security",
+     "Armour for PHP websites. Spots changed files and hidden backdoors."),
+    ("pahara", "Pahara", "Python, security",
+     "A night watch for server logs. Shows who attacked and whether they got in."),
+    ("site-guard", "Site Guard", "Python, Django, security",
+     "Grades how well a website is protected and shows the line that fixes each gap."),
+    ("mail-trail", "Mail Trail", "JavaScript, security",
+     "Follows an email back to its sender and shows if the name is fake."),
+    ("link-xray", "Link X-ray", "JavaScript, security",
+     "Takes a suspicious link apart to show where it really goes."),
+    ("sajha-chabi", "Sajha Chabi", "JavaScript, cryptography",
+     "Splits a secret into keys that only open it when people work together."),
+    ("cipher-himal", "Cipher Himal", "JavaScript, Web Crypto, WebGL2",
+     "Encrypts a message in your browser and turns it into a link you can share."),
     ("dhwani", "Dhwani", "JavaScript, Web Audio, Canvas",
      "Play singing bowls and watch sand settle into the shape of the sound."),
     ("akash", "Akash", "JavaScript, Canvas, astronomy",
      "The real night sky over Nepal at any hour, with Nepali star names."),
-    ("site-guard", "Site Guard", "Python, Django",
-     "Grades how well a website is protected and shows the line that fixes each gap."),
-    ("link-xray", "Link X-ray", "JavaScript, security",
-     "Takes a suspicious link apart to show where it really goes."),
     ("php-mini-apps", "PHP Mini Apps", "PHP 8.3, no framework",
      "QR encoder, two-factor codes, maze solver and more. PHPStan at its strictest."),
     ("hash-mandala", "Hash Mandala", "Python, no dependencies",
      "Turns any file into its own mandala. Change one letter and it all changes."),
-    ("cipher-himal", "Cipher Himal", "JavaScript, Web Crypto, WebGL2",
-     "Encrypts a message in your browser and turns it into a link you can share."),
 ]
 
 
@@ -266,7 +275,7 @@ def stack(theme, wide):
 
 def numbers(theme, wide):
     count = sum(n for _, n in TESTS)
-    art = Art(theme, WIDE if wide else NARROW, 226 if wide else 442, f"{count} automated tests, and the languages of these projects")
+    art = Art(theme, WIDE if wide else NARROW, 314 if wide else 530, f"{count} automated tests, and the languages of these projects")
     art.heading(20, "tests", f"{count} automated, all passing")
     for i, (label, passed) in enumerate(TESTS):
         # One square is one test.
@@ -276,7 +285,7 @@ def numbers(theme, wide):
         cells = [(112 + n * pitch, y - 9, 5 if (n + i) % 3 else 6, n // 2 + i) for n in range(passed)]
         art.wave(cells, pitch - 1, step=0.08)
         art.text(112 + passed * pitch + 6, y, str(passed), 13, "soft")
-    ox, oy = (470, 0) if wide else (0, 236)
+    ox, oy = (470, 0) if wide else (0, 324)
     art.squares([(ox, oy + 10)], 11, "red")
     art.text(ox + 20, oy + 20, "languages", 16, bold=True)
     total = sum(n for _, n in CODE)
