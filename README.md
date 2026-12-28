@@ -8,7 +8,7 @@ I'm a full-stack developer. I build complete web applications, from the database
 
 ### [Git Durbar](https://github.com/anuzyadav/git-durbar)
 
-**JavaScript, three.js, GitHub API.** Type any GitHub username and walk through their projects as a 3D Nepali temple square, where every repository is a pagoda. **[Build your own square](https://anuzyadav.github.io/git-durbar/)**
+**JavaScript, three.js, GitHub API.** Type any GitHub username and walk through their projects as a 3D Nepali temple square, where every repository is a pagoda below the real Himalaya. **[Build your own square](https://anuzyadav.github.io/git-durbar/)**
 
 [![A flight over a temple square at dusk, then at night](https://raw.githubusercontent.com/anuzyadav/git-durbar/main/docs/preview.webp)](https://anuzyadav.github.io/git-durbar/)
 
