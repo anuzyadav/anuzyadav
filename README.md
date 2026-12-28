@@ -1,8 +1,8 @@
 # Anuz Yadav
 
-**Full-Stack Developer & Cyber Security**
+**Software Engineer & Cyber Security**
 
-I build complete web applications, from the database to the browser, with **PHP and Laravel** or **Python and Django**. Security is part of the work from the start. I have worked with companies in Nepal and Australia, and taught cyber security. I am a Certified Ethical Hacker (EC-Council).
+I'm a full-stack developer. I build complete web applications, from the database to the browser, with **PHP and Laravel** or **Python and Django**. Security is part of the work from the start. I have worked with companies in Nepal and Australia, and taught cyber security. I am a Certified Ethical Hacker (EC-Council).
 
 ## Selected projects
 
