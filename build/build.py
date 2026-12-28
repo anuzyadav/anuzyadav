@@ -60,17 +60,20 @@ BRAND = {
 }
 
 # Automated tests in each project.
-TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Pahara", 14), ("Link X-ray", 10), ("Mail Trail", 10),
-         ("Sajha Chabi", 9), ("Git Durbar", 8), ("Kavach", 8), ("Hash Mandala", 7), ("Akash", 6),
-         ("Cipher Himal", 6), ("Dhwani", 5)]
+TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Pahara", 14), ("Bhandar", 13), ("Dwar", 10), ("Link X-ray", 10), ("Mail Trail", 10), ("Sajha Chabi", 9), ("Git Durbar", 8), ("Kavach", 8),
+         ("Hash Mandala", 7), ("Akash", 6), ("Cipher Himal", 6), ("Dhwani", 5)]
 
 # Bytes of hand-written code in the projects above, without libraries.
-CODE = [("JavaScript", 153482), ("PHP", 88746), ("Python", 65776), ("CSS", 31244), ("HTML", 19573)]
+CODE = [("JavaScript", 156545), ("PHP", 117466), ("Python", 84534), ("CSS", 34318), ("HTML", 20839)]
 CODE_FILL = [6, 4, 2, "ink", "soft"]
 
 PROJECTS = [
     ("git-durbar", "Git Durbar", "JavaScript, three.js, GitHub API",
      "Any GitHub profile as a 3D Nepali temple square below the real Himalaya."),
+    ("dwar", "Dwar", "PHP, WebAuthn, security",
+     "Signs people in with passkeys instead of passwords. Every check written by hand."),
+    ("bhandar", "Bhandar", "Python, database",
+     "A small database that keeps its promise, even when the power goes out."),
     ("kavach", "Kavach", "PHP 8.1, security",
      "Armour for PHP websites. Spots changed files and hidden backdoors."),
     ("pahara", "Pahara", "Python, security",
@@ -275,7 +278,7 @@ def stack(theme, wide):
 
 def numbers(theme, wide):
     count = sum(n for _, n in TESTS)
-    art = Art(theme, WIDE if wide else NARROW, 314 if wide else 530, f"{count} automated tests, and the languages of these projects")
+    art = Art(theme, WIDE if wide else NARROW, 358 if wide else 574, f"{count} automated tests, and the languages of these projects")
     art.heading(20, "tests", f"{count} automated, all passing")
     for i, (label, passed) in enumerate(TESTS):
         # One square is one test.
@@ -285,7 +288,7 @@ def numbers(theme, wide):
         cells = [(112 + n * pitch, y - 9, 5 if (n + i) % 3 else 6, n // 2 + i) for n in range(passed)]
         art.wave(cells, pitch - 1, step=0.08)
         art.text(112 + passed * pitch + 6, y, str(passed), 13, "soft")
-    ox, oy = (470, 0) if wide else (0, 324)
+    ox, oy = (470, 0) if wide else (0, 368)
     art.squares([(ox, oy + 10)], 11, "red")
     art.text(ox + 20, oy + 20, "languages", 16, bold=True)
     total = sum(n for _, n in CODE)
