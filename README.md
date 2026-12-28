@@ -43,6 +43,6 @@ I'm a full-stack developer. I build complete web applications, from the database
 
 ## Contact
 
-Email: [darkcipher26jan2024@gmail.com](mailto:darkcipher26jan2024@gmail.com)
+Email: [yadavanuj2024@gmail.com](mailto:yadavanuj2024@gmail.com)
 
 Instagram: [@anuzz_yadu](https://www.instagram.com/anuzz_yadu/)
