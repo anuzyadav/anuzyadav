@@ -3,7 +3,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/header-light-phone.svg">
   <source media="(max-width: 640px)" srcset="art/header-dark-phone.svg">
   <source media="(prefers-color-scheme: light)" srcset="art/header-light.svg">
-  <img src="art/header-dark.svg" alt="A portrait of Anuz Yadav and the Himalaya, drawn in squares. Software Engineer and Cyber Security. Full-stack developer in Nepal, working with PHP and Laravel, Python and Django.">
+  <img src="art/header-dark.svg" alt="Anuz, above the Himalaya, drawn in squares. Software Engineer and Cyber Security. Full-stack developer in Nepal, working with PHP and Laravel, Python and Django.">
 </picture>
 
 <picture>
@@ -24,24 +24,21 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/numbers-light-phone.svg">
   <source media="(max-width: 640px)" srcset="art/numbers-dark-phone.svg">
   <source media="(prefers-color-scheme: light)" srcset="art/numbers-light.svg">
-  <img src="art/numbers-dark.svg" alt="68 automated tests: PHP Mini Apps 30, Site Guard 24, Git Durbar 8, Cipher Himal 6. Languages: JavaScript 37%, PHP 33%, Python 17%, CSS 8%, HTML 5%.">
-</picture>
-
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/work-light-phone.svg">
-  <source media="(max-width: 640px)" srcset="art/work-dark-phone.svg">
-  <source media="(prefers-color-scheme: light)" srcset="art/work-light.svg">
-  <img src="art/work-dark.svg" alt="Experience: remote work for Australia, February 2023 to March 2026. IT officer in Nepal, February 2024 to April 2026. Web and design for a media company, June 2024 to August 2025. Cyber security teacher, March to November 2026.">
+  <img src="art/numbers-dark.svg" alt="96 automated tests: PHP Mini Apps 30, Site Guard 24, Link X-ray 10, Git Durbar 8, Hash Mandala 7, Akash 6, Cipher Himal 6, Dhwani 5. Languages: JavaScript 45%, PHP 25%, Python 16%, CSS 9%, HTML 5%.">
 </picture>
 
 [![A flight over a temple square below the real Himalaya, at dusk and at night](https://raw.githubusercontent.com/anuzyadav/git-durbar/main/docs/preview.webp)](https://anuzyadav.github.io/git-durbar/)
 
-<a href="https://github.com/anuzyadav/git-durbar"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/git-durbar-light.svg">  <img src="art/git-durbar-dark.svg" alt="Git Durbar: any GitHub profile as a 3D Nepali temple square below the real Himalaya" width="418"></picture></a>
-<a href="https://github.com/anuzyadav/site-guard"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/site-guard-light.svg">  <img src="art/site-guard-dark.svg" alt="Site Guard: grades how well a website is protected and shows the line that fixes each gap" width="418"></picture></a>
-<a href="https://github.com/anuzyadav/php-mini-apps"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/php-mini-apps-light.svg">  <img src="art/php-mini-apps-dark.svg" alt="PHP Mini Apps: QR encoder, two-factor codes, maze solver and more" width="418"></picture></a>
-<a href="https://github.com/anuzyadav/cipher-himal"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/cipher-himal-light.svg">  <img src="art/cipher-himal-dark.svg" alt="Cipher Himal: encrypts a message in your browser and turns it into a link" width="418"></picture></a>
+<a href="https://github.com/anuzyadav/git-durbar"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/git-durbar-light.svg">  <img src="art/git-durbar-dark.svg" alt="Git Durbar: Any GitHub profile as a 3D Nepali temple square below the real Himalaya." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/dhwani"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/dhwani-light.svg">  <img src="art/dhwani-dark.svg" alt="Dhwani: Play singing bowls and watch sand settle into the shape of the sound." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/akash"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/akash-light.svg">  <img src="art/akash-dark.svg" alt="Akash: The real night sky over Nepal at any hour, with Nepali star names." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/site-guard"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/site-guard-light.svg">  <img src="art/site-guard-dark.svg" alt="Site Guard: Grades how well a website is protected and shows the line that fixes each gap." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/link-xray"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/link-xray-light.svg">  <img src="art/link-xray-dark.svg" alt="Link X-ray: Takes a suspicious link apart to show where it really goes." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/php-mini-apps"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/php-mini-apps-light.svg">  <img src="art/php-mini-apps-dark.svg" alt="PHP Mini Apps: QR encoder, two-factor codes, maze solver and more. PHPStan at its strictest." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/hash-mandala"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/hash-mandala-light.svg">  <img src="art/hash-mandala-dark.svg" alt="Hash Mandala: Turns any file into its own mandala. Change one letter and it all changes." width="418"></picture></a>
+<a href="https://github.com/anuzyadav/cipher-himal"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/cipher-himal-light.svg">  <img src="art/cipher-himal-dark.svg" alt="Cipher Himal: Encrypts a message in your browser and turns it into a link you can share." width="418"></picture></a>
 
-**Try them live:** [Git Durbar](https://anuzyadav.github.io/git-durbar/) and [Cipher Himal](https://anuzyadav.github.io/cipher-himal/)
+**Try them live:** [Git Durbar](https://anuzyadav.github.io/git-durbar/), [Dhwani](https://anuzyadav.github.io/dhwani/), [Akash](https://anuzyadav.github.io/akash/), [Link X-ray](https://anuzyadav.github.io/link-xray/) and [Cipher Himal](https://anuzyadav.github.io/cipher-himal/)
 
 **Contact:** [yadavanuj2024@gmail.com](mailto:yadavanuj2024@gmail.com) or Instagram [@anuzz_yadu](https://www.instagram.com/anuzz_yadu/)
 
