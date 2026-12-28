@@ -38,13 +38,13 @@ LETTERS = {
     "V": "10001 10001 10001 10001 10001 01010 00100",
 }
 
-LOG = [
-    ("now", "building full-stack web apps, secure from the start"),
-    ("2026", "built Git Durbar, GitHub profiles as 3D temple squares"),
-    ("2026", "built Site Guard, a website security checker"),
-    ("2026", "taught cyber security"),
-    ("2024", "became an IT officer in Nepal"),
-    ("2023", "started remote work for Australia"),
+# The first line is where every branch meets, the last is where they start.
+ABOUT = [
+    ("(HEAD -> main)", "I build web apps, and I know how they get broken."),
+    ("security", "Certified Ethical Hacker. I test, harden and teach."),
+    ("back-end", "PHP and Laravel, Python and Django, solid databases."),
+    ("front-end", "JavaScript, from clean forms to walkable 3D worlds."),
+    ("root", "Made in Nepal. Worked with teams in Australia."),
 ]
 
 STACK = [
@@ -238,25 +238,31 @@ def header(theme, wide):
 
 
 def about(theme, wide):
-    rows, y = [], 52
-    for i, (when, what) in enumerate(LOG):
-        lines = [what] if wide else wrap(what, 40)
-        if i == 0 and not wide:
-            lines.insert(0, "")
-        rows.append((y, when, lines))
-        y += 29 if wide else 18 * len(lines) + 12
-    art = Art(theme, WIDE if wide else NARROW, y - 8, "About Anuz Yadav, as a commit graph")
-    art.heading(20, "about", "git log --graph")
-    art.body.append(f'<path d="M7 47V{rows[-1][0] - 5}" stroke="{art.t["red"]}" stroke-width="2"/>')
-    for i, (y, when, lines) in enumerate(rows):
-        size, left = (14, 80) if wide else (13, 68)
-        art.squares([(1, y - 11)], 12, "red", 0.6 + i * 0.25)
-        art.text(28, y, when, size, "soft")
-        for n, line in enumerate(lines):
-            x = left
-            if i == n == 0:
-                x = art.text(x, y, "(HEAD -> main) ", size, "red", True)
-            art.text(x, y + n * 18, line, size)
+    """Three branches leave the root, light up on the way and merge at the top."""
+    lane, left, row, limit = (28, 122, 50, 80) if wide else (18, 78, 66, 41)
+    size = 15 if wide else 13
+    top, last = 46, len(ABOUT) - 1
+    bottom = top + last * row
+    art = Art(theme, WIDE if wide else NARROW, bottom + (40 if wide else 52), "About Anuz Yadav, as branches that merge")
+    art.heading(20, "about", "git log --graph --all")
+
+    dots, step = [], 8
+    for n in range(4):
+        x = n * lane
+        for y in range(top + step, bottom, step):
+            dots.append((x + 4, y + 4, (6, 5, 4, 3)[n], (x + bottom - y) // 14))
+    for x in range(step, 3 * lane, step):
+        dots.append((x + 4, bottom + 4, 4, x // 14))
+        dots.append((x + 4, top + 4, 6, (x + bottom - top) // 14))
+    art.wave(dots, 4, step=0.07)
+
+    for i, (branch, words) in enumerate(ABOUT):
+        y = top + i * row
+        x = 0 if i in (0, last) else (last - i) * lane
+        art.squares([(max(0, x - 1), y - 1)], 14, "red", 0.6 + (x + bottom - y) // 14 * 0.07)
+        art.text(left, y + 11, branch, size, "red", True)
+        for n, line in enumerate(wrap(words, limit)):
+            art.text(left, y + 31 + n * 17, line, size)
     return art
 
 
