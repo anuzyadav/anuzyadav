@@ -10,7 +10,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/about-light-phone.svg">
   <source media="(max-width: 640px)" srcset="art/about-dark-phone.svg">
   <source media="(prefers-color-scheme: light)" srcset="art/about-light.svg">
-  <img src="art/about-dark.svg" alt="About: building full-stack web apps, secure from the start. 2026: built Git Durbar and Site Guard, and taught cyber security. 2024: became an IT officer in Nepal. 2023: started remote work for Australia.">
+  <img src="art/about-dark.svg" alt="About: I build web apps, and I know how they get broken. Security: Certified Ethical Hacker, I test, harden and teach. Back-end: PHP and Laravel, Python and Django, solid databases. Front-end: JavaScript, from clean forms to walkable 3D worlds. Made in Nepal, worked with teams in Australia.">
 </picture>
 
 <picture>
