@@ -1,48 +1,48 @@
-# Anuz Yadav
+<!-- Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu -->
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/header-light-phone.svg">
+  <source media="(max-width: 640px)" srcset="art/header-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset="art/header-light.svg">
+  <img src="art/header-dark.svg" alt="A portrait of Anuz Yadav and the Himalaya, drawn in squares. Software Engineer and Cyber Security. Full-stack developer in Nepal, working with PHP and Laravel, Python and Django.">
+</picture>
 
-**Software Engineer & Cyber Security**
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/about-light-phone.svg">
+  <source media="(max-width: 640px)" srcset="art/about-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset="art/about-light.svg">
+  <img src="art/about-dark.svg" alt="About: building full-stack web apps, secure from the start. 2026: built Git Durbar and Site Guard, and taught cyber security. 2024: became an IT officer in Nepal. 2023: started remote work for Australia.">
+</picture>
 
-I'm a full-stack developer. I build complete web applications, from the database to the browser, with **PHP and Laravel** or **Python and Django**. Security is part of the work from the start. I have worked with companies in Nepal and Australia, and taught cyber security. I am a Certified Ethical Hacker (EC-Council).
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/stack-light-phone.svg">
+  <source media="(max-width: 640px)" srcset="art/stack-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset="art/stack-light.svg">
+  <img src="art/stack-dark.svg" alt="Stack: PHP, Laravel, WordPress, Python, Django, JavaScript, three.js, HTML, CSS, Tailwind, Bootstrap, MySQL, SQLite, Git, Linux, cPanel.">
+</picture>
 
-## Selected projects
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/numbers-light-phone.svg">
+  <source media="(max-width: 640px)" srcset="art/numbers-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset="art/numbers-light.svg">
+  <img src="art/numbers-dark.svg" alt="68 automated tests: PHP Mini Apps 30, Site Guard 24, Git Durbar 8, Cipher Himal 6. Languages: JavaScript 37%, PHP 33%, Python 17%, CSS 8%, HTML 5%.">
+</picture>
 
-### [Git Durbar](https://github.com/anuzyadav/git-durbar)
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="art/work-light-phone.svg">
+  <source media="(max-width: 640px)" srcset="art/work-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset="art/work-light.svg">
+  <img src="art/work-dark.svg" alt="Experience: remote work for Australia, February 2023 to March 2026. IT officer in Nepal, February 2024 to April 2026. Web and design for a media company, June 2024 to August 2025. Cyber security teacher, March to November 2026.">
+</picture>
 
-**JavaScript, three.js, GitHub API.** Type any GitHub username and walk through their projects as a 3D Nepali temple square, where every repository is a pagoda below the real Himalaya. **[Build your own square](https://anuzyadav.github.io/git-durbar/)**
+[![A flight over a temple square below the real Himalaya, at dusk and at night](https://raw.githubusercontent.com/anuzyadav/git-durbar/main/docs/preview.webp)](https://anuzyadav.github.io/git-durbar/)
 
-[![A flight over a temple square at dusk, then at night](https://raw.githubusercontent.com/anuzyadav/git-durbar/main/docs/preview.webp)](https://anuzyadav.github.io/git-durbar/)
+<a href="https://github.com/anuzyadav/git-durbar"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/git-durbar-light.svg">  <img src="art/git-durbar-dark.svg" alt="Git Durbar: any GitHub profile as a 3D Nepali temple square below the real Himalaya" width="418"></picture></a>
+<a href="https://github.com/anuzyadav/site-guard"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/site-guard-light.svg">  <img src="art/site-guard-dark.svg" alt="Site Guard: grades how well a website is protected and shows the line that fixes each gap" width="418"></picture></a>
+<a href="https://github.com/anuzyadav/php-mini-apps"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/php-mini-apps-light.svg">  <img src="art/php-mini-apps-dark.svg" alt="PHP Mini Apps: QR encoder, two-factor codes, maze solver and more" width="418"></picture></a>
+<a href="https://github.com/anuzyadav/cipher-himal"><picture>  <source media="(prefers-color-scheme: light)" srcset="art/cipher-himal-light.svg">  <img src="art/cipher-himal-dark.svg" alt="Cipher Himal: encrypts a message in your browser and turns it into a link" width="418"></picture></a>
 
-### [Site Guard](https://github.com/anuzyadav/site-guard)
+**Try them live:** [Git Durbar](https://anuzyadav.github.io/git-durbar/) and [Cipher Himal](https://anuzyadav.github.io/cipher-himal/)
 
-**Python, Django, JavaScript.** Checks how well a website is protected, grades it from A to F, and shows the exact line that fixes each gap. It has a web interface, a JSON API and saved reports, and it is built to resist server-side request forgery.
+**Contact:** [yadavanuj2024@gmail.com](mailto:yadavanuj2024@gmail.com) or Instagram [@anuzz_yadu](https://www.instagram.com/anuzz_yadu/)
 
-[![A Site Guard report with a grade and a list of things to fix](https://raw.githubusercontent.com/anuzyadav/site-guard/main/docs/report.png)](https://github.com/anuzyadav/site-guard)
-
-### [PHP Mini Apps](https://github.com/anuzyadav/php-mini-apps)
-
-**PHP 8.3, no framework.** Five small apps, including a QR code encoder, two-factor login codes (RFC 6238) and a maze solver. The code has automated tests and passes PHPStan at its strictest level.
-
-[![A maze being solved by a breadth-first search](https://raw.githubusercontent.com/anuzyadav/php-mini-apps/main/docs/maze.svg)](https://github.com/anuzyadav/php-mini-apps)
-
-### [Cipher Himal](https://github.com/anuzyadav/cipher-himal)
-
-**JavaScript, Web Crypto, WebGL2.** Encrypts a message with AES-256-GCM in the browser and turns it into a link you can share. Nothing is sent to a server. **[Open the live site](https://anuzyadav.github.io/cipher-himal/)**
-
-[![Mountains drawn with encrypted text](https://raw.githubusercontent.com/anuzyadav/cipher-himal/main/docs/night.jpg)](https://anuzyadav.github.io/cipher-himal/)
-
-## What I work with
-
-| Area | Tools |
-| --- | --- |
-| PHP | Laravel, WordPress, Composer, PHPUnit, PHPStan |
-| Python | Django, REST APIs, automated testing |
-| Front end | JavaScript, HTML, CSS, Tailwind CSS, Bootstrap |
-| Data | MySQL, SQLite |
-| Security | Web application security, encryption, two-factor authentication, server patching |
-| Tools | Git, Linux, cPanel |
-
-## Contact
-
-Email: [yadavanuj2024@gmail.com](mailto:yadavanuj2024@gmail.com)
-
-Instagram: [@anuzz_yadu](https://www.instagram.com/anuzz_yadu/)
+<sub>Every square on this page is drawn by [one Python file](build/build.py). The mountain is Dhaulagiri, from a [photo by Stefan](https://commons.wikimedia.org/wiki/File:Poon_Hill_Panorama.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), turned into squares.</sub>
