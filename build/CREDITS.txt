@@ -1,0 +1,8 @@
+Mountain: "Poon Hill Panorama" by Stefan, CC BY 2.0, cropped and turned into squares.
+https://commons.wikimedia.org/wiki/File:Poon_Hill_Panorama.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+Icons: Simple Icons, CC0 1.0. https://simpleicons.org
+The logos belong to their owners.
+
+Font: JetBrains Mono, SIL Open Font License 1.1 (see font/LICENSE.txt).
