@@ -1,20 +1,26 @@
 # Anuz Yadav
 
-**Software Engineer & Cyber Security**
+**Full-Stack Developer & Cyber Security**
 
-I build web applications with PHP and Laravel, and I care about how they are secured. I have worked with companies in Nepal and Australia, and taught cyber security. I am a Certified Ethical Hacker (EC-Council).
+I build complete web applications, from the database to the browser, with **PHP and Laravel** or **Python and Django**. Security is part of the work from the start. I have worked with companies in Nepal and Australia, and taught cyber security. I am a Certified Ethical Hacker (EC-Council).
 
 ## Selected projects
 
+### [Site Guard](https://github.com/anuzyadav/site-guard)
+
+**Python, Django, JavaScript.** Checks how well a website is protected, grades it from A to F, and shows the exact line that fixes each gap. It has a web interface, a JSON API and saved reports, and it is built to resist server-side request forgery.
+
+[![A Site Guard report with a grade and a list of things to fix](https://raw.githubusercontent.com/anuzyadav/site-guard/main/docs/report.png)](https://github.com/anuzyadav/site-guard)
+
 ### [PHP Mini Apps](https://github.com/anuzyadav/php-mini-apps)
 
-Five small apps in plain PHP 8.3, with no framework and no runtime dependencies. They include a QR code encoder, two-factor login codes (RFC 6238) and a maze solver. The code has automated tests and passes PHPStan at its strictest level.
+**PHP 8.3, no framework.** Five small apps, including a QR code encoder, two-factor login codes (RFC 6238) and a maze solver. The code has automated tests and passes PHPStan at its strictest level.
 
 [![A maze being solved by a breadth-first search](https://raw.githubusercontent.com/anuzyadav/php-mini-apps/main/docs/maze.svg)](https://github.com/anuzyadav/php-mini-apps)
 
 ### [Cipher Himal](https://github.com/anuzyadav/cipher-himal)
 
-A browser tool that encrypts a message with AES-256-GCM and turns it into a link you can share. Nothing is sent to a server. The mountain view is drawn with WebGL2 shaders, without a 3D library. **[Open the live site](https://anuzyadav.github.io/cipher-himal/)**
+**JavaScript, Web Crypto, WebGL2.** Encrypts a message with AES-256-GCM in the browser and turns it into a link you can share. Nothing is sent to a server. **[Open the live site](https://anuzyadav.github.io/cipher-himal/)**
 
 [![Mountains drawn with encrypted text](https://raw.githubusercontent.com/anuzyadav/cipher-himal/main/docs/night.jpg)](https://anuzyadav.github.io/cipher-himal/)
 
@@ -22,10 +28,12 @@ A browser tool that encrypts a message with AES-256-GCM and turns it into a link
 
 | Area | Tools |
 | --- | --- |
-| Back end | PHP, Laravel, MySQL, Node.js, Python |
+| PHP | Laravel, WordPress, Composer, PHPUnit, PHPStan |
+| Python | Django, REST APIs, automated testing |
 | Front end | JavaScript, HTML, CSS, Tailwind CSS, Bootstrap |
-| Websites | WordPress, cPanel hosting, updates and server patching |
-| Security | Web application security, encryption, two-factor authentication |
+| Data | MySQL, SQLite |
+| Security | Web application security, encryption, two-factor authentication, server patching |
+| Tools | Git, Linux, cPanel |
 
 ## Contact
 
