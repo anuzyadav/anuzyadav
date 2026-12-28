@@ -1,6 +1,27 @@
 ![logo](https://github.com/dark-cipher-26jan/dark-cipher-26jan/blob/main/Untitled%20(1).png)
 <h1 align="center">Hi 👋, I'm Anuz Yadav</h1>
 <h3 align="center">Innovation at the Intersection of Hacking & Coding...</h3>
+
+## PHP that draws
+
+<a href="https://github.com/dark-cipher-26jan/php-mini-apps"><img src="https://raw.githubusercontent.com/dark-cipher-26jan/php-mini-apps/main/docs/blink.svg" width="100%" alt="A girl's eyes that look around, blink and wink, drawn by PHP"></a>
+
+**[Six small PHP apps](https://github.com/dark-cipher-26jan/php-mini-apps)** in plain PHP 8.3, with no framework and no runtime dependencies. They include a QR encoder written from scratch, two-factor login codes, a maze solver and these blinking eyes. The code passes PHPStan at its strictest level and has automated tests.
+
+<p>
+<a href="https://github.com/dark-cipher-26jan/php-mini-apps"><img src="https://raw.githubusercontent.com/dark-cipher-26jan/php-mini-apps/main/docs/gurans.svg" width="43%" alt="Nepal's national flower blooming"></a>
+<a href="https://github.com/dark-cipher-26jan/php-mini-apps"><img src="https://raw.githubusercontent.com/dark-cipher-26jan/php-mini-apps/main/docs/maze.svg" width="55%" alt="A maze being solved"></a>
+</p>
+<a href="https://github.com/dark-cipher-26jan/php-mini-apps"><img src="https://raw.githubusercontent.com/dark-cipher-26jan/php-mini-apps/main/docs/life.svg" width="100%" alt="The name ANUZ playing the Game of Life"></a>
+
+## Cipher Himal
+
+<a href="https://dark-cipher-26jan.github.io/cipher-himal/"><img src="https://raw.githubusercontent.com/dark-cipher-26jan/cipher-himal/main/docs/preview.webp" width="100%" alt="A flight over mountains made of Devanagari letters, ending in a sunrise"></a>
+
+A 3D Himalaya drawn entirely in encrypted text. Hide a message in the mountains, share the link, and the sun rises when the right passphrase opens it. **[Try it live](https://dark-cipher-26jan.github.io/cipher-himal/)** or **[read the code](https://github.com/dark-cipher-26jan/cipher-himal)**.
+
+## About me
+
 <img align="right" alt="coding" width="400" src="https://github.com/dark-cipher-26jan/dark-cipher-26jan/blob/main/dark.gif"> 
 
 - 🔭 I’m currently working For:- [J&T Associates](https://jnt.com.np/)
