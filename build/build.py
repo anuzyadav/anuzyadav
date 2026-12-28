@@ -141,7 +141,7 @@ class Art:
         if not spots:
             return
         colour = self.t["ramp"][fill] if isinstance(fill, int) else self.t.get(fill, fill)
-        path = "".join(f"M{x:g} {y:g}h{size}v{size}h-{size}z" for x, y in spots)
+        path = "".join(f"M{round(x, 1):g} {round(y, 1):g}h{size}v{size}h-{size}z" for x, y in spots)
         wave = "" if delay is None else f' class="w" style="animation-delay:{delay:.2f}s"'
         self.body.append(f'<path fill="{colour}"{wave} d="{path}"/>')
 
@@ -202,23 +202,38 @@ def mountain_cells(box, x, y, pitch, cols, rows):
     return cells
 
 
+def portrait_cells(theme, x, y, pitch, cols=58, rows=62):
+    photo = Image.open(HERE / "portrait.png").resize((cols, rows), Image.LANCZOS)
+    cells = []
+    for r in range(rows):
+        for c in range(cols):
+            light, person = photo.getpixel((c, r))
+            if person < 128:
+                continue
+            level = min(7, 1 + int((max(0, light - 16) / 190) ** 0.75 * 7))
+            if theme == "light":
+                level = 8 - level  # dark hair stays dark on a white page
+            cells.append((x + c * pitch, y + r * pitch, level, (r + c) // 6))
+    return cells
+
+
 def header(theme, wide):
     title = "Anuz Yadav, Software Engineer and Cyber Security"
     if wide:
-        art = Art(theme, WIDE, 262, title)
-        art.wave(mountain_cells((0, 0, 1440, 240), 0, 42, 6, 141, 24), 5)
-        art.wave(name_cells("ANUZ YADAV", 0, 6, 10), 8, step=0.035)
-        y, size, small = 222, 22, 15
-        art.text(0, y, "Software Engineer & Cyber Security", size, bold=True)
-        art.text(0, y + 28, "Full-stack developer in Nepal. PHP and Laravel, Python and Django.", small, "soft")
+        art = Art(theme, WIDE, 256, title)
+        left = 256
+        art.wave(portrait_cells(theme, 0, 2, 4), 3.4)
+        art.wave(mountain_cells((0, 0, 1440, 240), left, 88, 5, 118, 20), 4)
+        art.wave(name_cells("ANUZ YADAV", left, 8, 10), 8, step=0.035)
+        art.text(left, 218, "Software Engineer & Cyber Security", 21, bold=True)
+        art.text(left, 243, "Full-stack: PHP and Laravel, Python and Django. Nepal.", 15, "soft")
     else:
-        art = Art(theme, NARROW, 408, title)
-        art.wave(name_cells("ANUZ", 0, 6, 11), 9, step=0.035)
-        art.wave(name_cells("YADAV", 0, 94, 11, 8), 9, step=0.035)
-        art.wave(mountain_cells((880, 0, 1540, 248), 0, 186, 5, 80, 30), 4)
-        art.text(0, 358, "Software Engineer & Cyber Security", 18, bold=True)
-        art.text(0, 381, "Full-stack developer in Nepal.", 14, "soft")
-        art.text(0, 401, "PHP and Laravel, Python and Django.", 14, "soft")
+        art = Art(theme, NARROW, 452, title)
+        art.wave(portrait_cells(theme, 0, 2, 5), 4.2)
+        art.wave(name_cells("ANUZ YADAV", 0, 332, 6.7), 5.6, step=0.035)
+        art.text(0, 406, "Software Engineer & Cyber Security", 18, bold=True)
+        art.text(0, 426, "Full-stack: PHP and Laravel,", 14, "soft")
+        art.text(0, 445, "Python and Django. Nepal.", 14, "soft")
     return art
 
 
