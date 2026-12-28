@@ -60,28 +60,28 @@ BRAND = {
 }
 
 # Automated tests in each project.
-TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Git Durbar", 8), ("Cipher Himal", 6)]
+TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Link X-ray", 10), ("Git Durbar", 8),
+         ("Hash Mandala", 7), ("Akash", 6), ("Cipher Himal", 6), ("Dhwani", 5)]
 
-# Bytes of hand-written code in the four projects above, without libraries.
-CODE = [("JavaScript", 73577), ("PHP", 66399), ("Python", 34503), ("CSS", 15931), ("HTML", 9301)]
+# Bytes of hand-written code in the projects above, without libraries.
+CODE = [("JavaScript", 124700), ("PHP", 66399), ("Python", 44325), ("CSS", 23947), ("HTML", 14847)]
 CODE_FILL = [6, 4, 2, "ink", "soft"]
-
-# (what, first month, last month)
-WORK = [
-    ("Remote, Australia", (2023, 2), (2026, 3)),
-    ("IT officer, Nepal", (2024, 2), (2026, 4)),
-    ("Web and design, media", (2024, 6), (2025, 8)),
-    ("Cyber security teacher", (2026, 3), (2026, 11)),
-]
-WORK_START, WORK_END = (2023, 1), (2026, 12)
 
 PROJECTS = [
     ("git-durbar", "Git Durbar", "JavaScript, three.js, GitHub API",
      "Any GitHub profile as a 3D Nepali temple square below the real Himalaya."),
+    ("dhwani", "Dhwani", "JavaScript, Web Audio, Canvas",
+     "Play singing bowls and watch sand settle into the shape of the sound."),
+    ("akash", "Akash", "JavaScript, Canvas, astronomy",
+     "The real night sky over Nepal at any hour, with Nepali star names."),
     ("site-guard", "Site Guard", "Python, Django",
      "Grades how well a website is protected and shows the line that fixes each gap."),
+    ("link-xray", "Link X-ray", "JavaScript, security",
+     "Takes a suspicious link apart to show where it really goes."),
     ("php-mini-apps", "PHP Mini Apps", "PHP 8.3, no framework",
      "QR encoder, two-factor codes, maze solver and more. PHPStan at its strictest."),
+    ("hash-mandala", "Hash Mandala", "Python, no dependencies",
+     "Turns any file into its own mandala. Change one letter and it all changes."),
     ("cipher-himal", "Cipher Himal", "JavaScript, Web Crypto, WebGL2",
      "Encrypts a message in your browser and turns it into a link you can share."),
 ]
@@ -202,38 +202,21 @@ def mountain_cells(box, x, y, pitch, cols, rows):
     return cells
 
 
-def portrait_cells(theme, x, y, pitch, cols=58, rows=62):
-    photo = Image.open(HERE / "portrait.png").resize((cols, rows), Image.LANCZOS)
-    cells = []
-    for r in range(rows):
-        for c in range(cols):
-            light, person = photo.getpixel((c, r))
-            if person < 128:
-                continue
-            level = min(7, 1 + int((max(0, light - 16) / 190) ** 0.75 * 7))
-            if theme == "light":
-                level = 8 - level  # dark hair stays dark on a white page
-            cells.append((x + c * pitch, y + r * pitch, level, (r + c) // 6))
-    return cells
-
-
 def header(theme, wide):
-    title = "Anuz Yadav, Software Engineer and Cyber Security"
+    title = "Anuz, Software Engineer and Cyber Security"
     if wide:
-        art = Art(theme, WIDE, 256, title)
-        left = 256
-        art.wave(portrait_cells(theme, 0, 2, 4), 3.4)
-        art.wave(mountain_cells((0, 0, 1440, 240), left, 88, 5, 118, 20), 4)
-        art.wave(name_cells("ANUZ YADAV", left, 8, 10), 8, step=0.035)
-        art.text(left, 218, "Software Engineer & Cyber Security", 21, bold=True)
-        art.text(left, 243, "Full-stack: PHP and Laravel, Python and Django. Nepal.", 15, "soft")
+        art = Art(theme, WIDE, 298, title)
+        art.wave(mountain_cells((0, 0, 1440, 240), 0, 76, 6, 141, 24), 5)
+        art.wave(name_cells("ANUZ", 0, 4, 18), 15, step=0.07)
+        art.text(0, 256, "Software Engineer & Cyber Security", 22, bold=True)
+        art.text(0, 284, "Full-stack developer in Nepal. PHP and Laravel, Python and Django.", 15, "soft")
     else:
-        art = Art(theme, NARROW, 452, title)
-        art.wave(portrait_cells(theme, 0, 2, 5), 4.2)
-        art.wave(name_cells("ANUZ YADAV", 0, 332, 6.7), 5.6, step=0.035)
-        art.text(0, 406, "Software Engineer & Cyber Security", 18, bold=True)
-        art.text(0, 426, "Full-stack: PHP and Laravel,", 14, "soft")
-        art.text(0, 445, "Python and Django. Nepal.", 14, "soft")
+        art = Art(theme, NARROW, 372, title)
+        art.wave(name_cells("ANUZ", 0, 4, 17), 14, step=0.07)
+        art.wave(mountain_cells((880, 0, 1540, 248), 0, 146, 5, 80, 30), 4)
+        art.text(0, 322, "Software Engineer & Cyber Security", 18, bold=True)
+        art.text(0, 345, "Full-stack developer in Nepal.", 14, "soft")
+        art.text(0, 365, "PHP and Laravel, Python and Django.", 14, "soft")
     return art
 
 
@@ -282,20 +265,18 @@ def stack(theme, wide):
 
 
 def numbers(theme, wide):
-    art = Art(theme, WIDE if wide else NARROW, 214 if wide else 414,
-              "68 automated tests across four projects, and the languages they are written in")
-    art.heading(20, "tests", f"{sum(n for _, n in TESTS)} automated, all passing")
-    pitch = 12
-    for i, (label, count) in enumerate(TESTS):
+    count = sum(n for _, n in TESTS)
+    art = Art(theme, WIDE if wide else NARROW, 226 if wide else 442, f"{count} automated tests, and the languages of these projects")
+    art.heading(20, "tests", f"{count} automated, all passing")
+    for i, (label, passed) in enumerate(TESTS):
         # One square is one test.
-        x, base = (i * 104, 172) if wide else (i * 101, 172)
-        cells = [(x + 4 + (n % 5) * pitch, base - 14 - n // 5 * pitch, 5 if n % 3 else 6, n // 5 * 2 + i) for n in range(count)]
-        art.wave(cells, 10, step=0.12)
-        art.text(x + 4, base - 14 - ((count - 1) // 5) * pitch - 9, str(count), 14, bold=True)
-        first, _, rest = label.rpartition(" ")
-        art.text(x + 4, base + 14, first, 12, "soft")
-        art.text(x + 4, base + 30, rest, 12, "soft")
-    ox, oy = (470, 0) if wide else (0, 216)
+        y = 56 + i * 22
+        art.text(0, y, label, 13)
+        pitch = 9 if wide else 8.5
+        cells = [(112 + n * pitch, y - 9, 5 if (n + i) % 3 else 6, n // 2 + i) for n in range(passed)]
+        art.wave(cells, pitch - 1, step=0.08)
+        art.text(112 + passed * pitch + 6, y, str(passed), 13, "soft")
+    ox, oy = (470, 0) if wide else (0, 236)
     art.squares([(ox, oy + 10)], 11, "red")
     art.text(ox + 20, oy + 20, "languages", 16, bold=True)
     total = sum(n for _, n in CODE)
@@ -312,34 +293,6 @@ def numbers(theme, wide):
     return art
 
 
-def month(date):
-    return (date[0] - WORK_START[0]) * 12 + date[1] - 1
-
-
-def work(theme, wide):
-    months = month(WORK_END) + 1
-    pitch, row, left = (13, 30, 222) if wide else (8.3, 48, 0)
-    size = 11 if wide else 7
-    art = Art(theme, WIDE if wide else NARROW, 66 + row * len(WORK), "Work since 2023, one square per month")
-    art.heading(20, "experience", "one square is one month")
-    for y in range(WORK_START[0], WORK_END[0] + 1):
-        art.text(left + month((y, 1)) * pitch, 48, str(y), 12, "soft")
-    for i, (label, first, last) in enumerate(WORK):
-        y = 60 + i * row
-        if wide:
-            art.text(0, y + 10, label, 14)
-        else:
-            art.text(0, y + 13, label, 13)
-            y += 20
-        cells = []
-        for m in range(months):
-            on = month(first) <= m <= month(last)
-            cells.append((round(left + m * pitch, 1), y, (5 if (m + i) % 4 else 6) if on else 0, m))
-        art.squares([c[:2] for c in cells if c[2] == 0], size, 0)
-        art.wave([c for c in cells if c[2]], size, step=0.05)
-    return art
-
-
 def project(theme, spec):
     _, name, tools, what = spec
     art = Art(theme, 410, 148, f"{name}. {what} {tools}")
@@ -352,7 +305,7 @@ def project(theme, spec):
     return art
 
 
-SECTIONS = {"header": header, "about": about, "stack": stack, "numbers": numbers, "work": work}
+SECTIONS = {"header": header, "about": about, "stack": stack, "numbers": numbers}
 
 
 def main():
