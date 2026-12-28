@@ -6,6 +6,12 @@ I'm a full-stack developer. I build complete web applications, from the database
 
 ## Selected projects
 
+### [Git Durbar](https://github.com/anuzyadav/git-durbar)
+
+**JavaScript, three.js, GitHub API.** Type any GitHub username and walk through their projects as a 3D Nepali temple square, where every repository is a pagoda. **[Build your own square](https://anuzyadav.github.io/git-durbar/)**
+
+[![A flight over a temple square at dusk, then at night](https://raw.githubusercontent.com/anuzyadav/git-durbar/main/docs/preview.webp)](https://anuzyadav.github.io/git-durbar/)
+
 ### [Site Guard](https://github.com/anuzyadav/site-guard)
 
 **Python, Django, JavaScript.** Checks how well a website is protected, grades it from A to F, and shows the exact line that fixes each gap. It has a web interface, a JSON API and saved reports, and it is built to resist server-side request forgery.
@@ -38,3 +44,5 @@ I'm a full-stack developer. I build complete web applications, from the database
 ## Contact
 
 Email: [darkcipher26jan2024@gmail.com](mailto:darkcipher26jan2024@gmail.com)
+
+Instagram: [@anuzz_yadu](https://www.instagram.com/anuzz_yadu/)
