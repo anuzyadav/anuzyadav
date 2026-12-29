@@ -60,11 +60,12 @@ BRAND = {
 }
 
 # Automated tests in each project.
-TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Pahara", 14), ("Bhandar", 13), ("Dwar", 10), ("Link X-ray", 10), ("Mail Trail", 10), ("Sajha Chabi", 9), ("Git Durbar", 8), ("Kavach", 8),
+TESTS = [("PHP Mini Apps", 30), ("Site Guard", 24), ("Pahara", 14), ("Bhandar", 13), ("Khoji", 11), ("Yantra", 11),
+         ("Dwar", 10), ("Link X-ray", 10), ("Mail Trail", 10), ("Sajha Chabi", 9), ("Git Durbar", 8), ("Kavach", 8),
          ("Hash Mandala", 7), ("Akash", 6), ("Cipher Himal", 6), ("Dhwani", 5)]
 
 # Bytes of hand-written code in the projects above, without libraries.
-CODE = [("JavaScript", 156545), ("PHP", 117466), ("Python", 84534), ("CSS", 34318), ("HTML", 20839)]
+CODE = [("JavaScript", 182256), ("PHP", 117466), ("Python", 102272), ("CSS", 38492), ("HTML", 23481)]
 CODE_FILL = [6, 4, 2, "ink", "soft"]
 
 PROJECTS = [
@@ -72,8 +73,12 @@ PROJECTS = [
      "Any GitHub profile as a 3D Nepali temple square below the real Himalaya."),
     ("dwar", "Dwar", "PHP, WebAuthn, security",
      "Signs people in with passkeys instead of passwords. Every check written by hand."),
+    ("yantra", "Yantra", "JavaScript, compiler",
+     "A small programming language with its own compiler. Watch the machine run it."),
     ("bhandar", "Bhandar", "Python, database",
      "A small database that keeps its promise, even when the power goes out."),
+    ("khoji", "Khoji", "Python, security",
+     "Finds leaked passwords and keys, even deep in the history of a project."),
     ("kavach", "Kavach", "PHP 8.1, security",
      "Armour for PHP websites. Spots changed files and hidden backdoors."),
     ("pahara", "Pahara", "Python, security",
@@ -278,7 +283,7 @@ def stack(theme, wide):
 
 def numbers(theme, wide):
     count = sum(n for _, n in TESTS)
-    art = Art(theme, WIDE if wide else NARROW, 358 if wide else 574, f"{count} automated tests, and the languages of these projects")
+    art = Art(theme, WIDE if wide else NARROW, 402 if wide else 618, f"{count} automated tests, and the languages of these projects")
     art.heading(20, "tests", f"{count} automated, all passing")
     for i, (label, passed) in enumerate(TESTS):
         # One square is one test.
@@ -288,7 +293,7 @@ def numbers(theme, wide):
         cells = [(112 + n * pitch, y - 9, 5 if (n + i) % 3 else 6, n // 2 + i) for n in range(passed)]
         art.wave(cells, pitch - 1, step=0.08)
         art.text(112 + passed * pitch + 6, y, str(passed), 13, "soft")
-    ox, oy = (470, 0) if wide else (0, 368)
+    ox, oy = (470, 0) if wide else (0, 412)
     art.squares([(ox, oy + 10)], 11, "red")
     art.text(ox + 20, oy + 20, "languages", 16, bold=True)
     total = sum(n for _, n in CODE)
